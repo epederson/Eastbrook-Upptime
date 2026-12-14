@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.66%",
     "time": 212,
-    "timeDay": 111,
-    "timeWeek": 139,
-    "timeMonth": 122,
+    "timeDay": 211,
+    "timeWeek": 156,
+    "timeMonth": 128,
     "timeYear": 204,
     "dailyMinutesDown": {
       "2026-01-05": 16,
@@ -52,8 +52,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 397,
-    "timeDay": 310,
-    "timeWeek": 453,
+    "timeDay": 312,
+    "timeWeek": 420,
     "timeMonth": 359,
     "timeYear": 373,
     "dailyMinutesDown": {
@@ -73,10 +73,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 529,
-    "timeDay": 396,
-    "timeWeek": 513,
-    "timeMonth": 517,
-    "timeYear": 553,
+    "timeDay": 182,
+    "timeWeek": 470,
+    "timeMonth": 508,
+    "timeYear": 552,
     "dailyMinutesDown": {
       "2025-12-18": 26
     }
@@ -87,18 +87,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "help-desk",
     "status": "down",
-    "uptime": "76.14%",
+    "uptime": "76.09%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "5.88%",
+    "uptimeYear": "5.60%",
     "time": 3662,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 365,
+    "timeYear": 369,
     "dailyMinutesDown": {
-      "2026-12-13": 650,
+      "2026-12-14": 695,
+      "2026-12-13": 1440,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
@@ -457,8 +458,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "97.88%",
     "time": 28,
-    "timeDay": 31,
-    "timeWeek": 42,
+    "timeDay": 19,
+    "timeWeek": 36,
     "timeMonth": 31,
     "timeYear": 29,
     "dailyMinutesDown": {
@@ -488,7 +489,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "ep",
     "status": "down",
-    "uptime": "16.66%",
+    "uptime": "16.65%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -499,7 +500,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-13": 650,
+      "2026-12-14": 696,
+      "2026-12-13": 1440,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
@@ -862,8 +864,7 @@
       "2025-12-18": 1440,
       "2025-12-17": 1440,
       "2025-12-16": 1440,
-      "2025-12-15": 1440,
-      "2025-12-14": 1440
+      "2025-12-15": 1440
     }
   }
 ]
