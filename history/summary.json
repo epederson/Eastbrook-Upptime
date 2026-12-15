@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.66%",
     "time": 212,
-    "timeDay": 211,
-    "timeWeek": 156,
-    "timeMonth": 128,
+    "timeDay": 191,
+    "timeWeek": 168,
+    "timeMonth": 131,
     "timeYear": 204,
     "dailyMinutesDown": {
       "2026-01-05": 16,
@@ -51,10 +51,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 397,
-    "timeDay": 312,
-    "timeWeek": 420,
-    "timeMonth": 359,
+    "time": 396,
+    "timeDay": 291,
+    "timeWeek": 388,
+    "timeMonth": 351,
     "timeYear": 373,
     "dailyMinutesDown": {
       "2026-01-26": 55,
@@ -73,10 +73,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 529,
-    "timeDay": 182,
-    "timeWeek": 470,
-    "timeMonth": 508,
-    "timeYear": 552,
+    "timeDay": 737,
+    "timeWeek": 511,
+    "timeMonth": 519,
+    "timeYear": 553,
     "dailyMinutesDown": {
       "2025-12-18": 26
     }
@@ -87,18 +87,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "help-desk",
     "status": "down",
-    "uptime": "76.09%",
+    "uptime": "76.03%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "5.60%",
-    "time": 3662,
+    "uptimeYear": "5.26%",
+    "time": 3553,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 369,
+    "timeYear": 379,
     "dailyMinutesDown": {
-      "2026-12-14": 695,
+      "2026-12-15": 1009,
+      "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
@@ -451,15 +452,15 @@
     "url": "$EASTBROOK_CAMPUS",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "eastbrook-campus",
-    "status": "up",
+    "status": "down",
     "uptime": "99.38%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.69%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "97.88%",
     "time": 28,
-    "timeDay": 19,
-    "timeWeek": 36,
+    "timeDay": 0,
+    "timeWeek": 34,
     "timeMonth": 31,
     "timeYear": 29,
     "dailyMinutesDown": {
@@ -480,7 +481,8 @@
       "2026-08-17": 122,
       "2026-08-18": 35,
       "2026-09-08": 138,
-      "2026-10-02": 372
+      "2026-10-02": 372,
+      "2026-12-15": 4
     }
   },
   {
@@ -489,7 +491,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "ep",
     "status": "down",
-    "uptime": "16.65%",
+    "uptime": "16.63%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -500,7 +502,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-14": 696,
+      "2026-12-15": 1009,
+      "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
@@ -863,8 +866,7 @@
       "2025-12-19": 1440,
       "2025-12-18": 1440,
       "2025-12-17": 1440,
-      "2025-12-16": 1440,
-      "2025-12-15": 1440
+      "2025-12-16": 1440
     }
   }
 ]
