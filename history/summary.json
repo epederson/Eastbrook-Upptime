@@ -13,8 +13,8 @@
     "time": 212,
     "timeDay": 191,
     "timeWeek": 168,
-    "timeMonth": 131,
-    "timeYear": 204,
+    "timeMonth": 128,
+    "timeYear": 203,
     "dailyMinutesDown": {
       "2026-01-05": 16,
       "2026-01-06": 23,
@@ -54,7 +54,7 @@
     "time": 396,
     "timeDay": 291,
     "timeWeek": 388,
-    "timeMonth": 351,
+    "timeMonth": 352,
     "timeYear": 373,
     "dailyMinutesDown": {
       "2026-01-26": 55,
@@ -75,7 +75,7 @@
     "time": 529,
     "timeDay": 737,
     "timeWeek": 511,
-    "timeMonth": 519,
+    "timeMonth": 528,
     "timeYear": 553,
     "dailyMinutesDown": {
       "2025-12-18": 26
@@ -87,18 +87,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "help-desk",
     "status": "down",
-    "uptime": "76.02%",
+    "uptime": "76.00%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "5.25%",
+    "uptimeYear": "5.11%",
     "time": 3553,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 379,
+    "timeYear": 366,
     "dailyMinutesDown": {
-      "2026-12-15": 1060,
+      "2026-12-16": 377,
+      "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -452,17 +453,17 @@
     "url": "$EASTBROOK_CAMPUS",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "eastbrook-campus",
-    "status": "down",
-    "uptime": "99.38%",
-    "uptimeDay": "96.20%",
-    "uptimeWeek": "99.46%",
-    "uptimeMonth": "99.88%",
-    "uptimeYear": "97.87%",
+    "status": "up",
+    "uptime": "99.34%",
+    "uptimeDay": "43.90%",
+    "uptimeWeek": "91.99%",
+    "uptimeMonth": "98.16%",
+    "uptimeYear": "97.73%",
     "time": 28,
-    "timeDay": 0,
-    "timeWeek": 34,
-    "timeMonth": 31,
-    "timeYear": 29,
+    "timeDay": 14,
+    "timeWeek": 31,
+    "timeMonth": 30,
+    "timeYear": 28,
     "dailyMinutesDown": {
       "2026-01-01": 22,
       "2026-01-16": 1067,
@@ -482,7 +483,8 @@
       "2026-08-18": 35,
       "2026-09-08": 138,
       "2026-10-02": 372,
-      "2026-12-15": 55
+      "2026-12-16": 373,
+      "2026-12-15": 435
     }
   },
   {
@@ -502,7 +504,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-15": 1060,
+      "2026-12-16": 377,
+      "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -865,8 +868,7 @@
       "2025-12-20": 1440,
       "2025-12-19": 1440,
       "2025-12-18": 1440,
-      "2025-12-17": 1440,
-      "2025-12-16": 1440
+      "2025-12-17": 1440
     }
   }
 ]
