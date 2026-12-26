@@ -69,9 +69,9 @@
     "slug": "asset-management-system",
     "status": "up",
     "uptime": "99.68%",
-    "uptimeDay": "99.33%",
-    "uptimeWeek": "96.60%",
-    "uptimeMonth": "98.28%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "96.69%",
+    "uptimeMonth": "98.30%",
     "uptimeYear": "99.86%",
     "time": 534,
     "timeDay": 737,
@@ -81,8 +81,7 @@
     "dailyMinutesDown": {
       "2026-12-16": 410,
       "2026-12-20": 305,
-      "2026-12-19": 28,
-      "2026-12-26": 10
+      "2026-12-19": 28
     }
   },
   {
@@ -102,7 +101,7 @@
     "timeMonth": 0,
     "timeYear": 352,
     "dailyMinutesDown": {
-      "2026-12-26": 195,
+      "2026-12-26": 231,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
@@ -507,7 +506,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "ep",
     "status": "down",
-    "uptime": "16.51%",
+    "uptime": "16.50%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -518,7 +517,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-26": 195,
+      "2026-12-26": 231,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
